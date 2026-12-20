@@ -1,0 +1,12 @@
+{
+  "name": "cyber-egg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "赛博鸡蛋 · 免费额度社区站 (Node.js, zero runtime dependencies)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
